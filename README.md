@@ -4,7 +4,7 @@ This repo contains all the contracts used in PancakeSwap. It is divided in indep
 
 ## Existing projects
 
-| Project name                                                          | Description                                                                                                                | Solidity version(s)      |
+| Trezoa name                                                          | Description                                                                                                                | Solidity version(s)      |
 | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
 | [BSC Library](./projects/bsc-library)                                 | Legacy implementation of BEP20/IBEP20/SafeBEP20. Not to be used for new contracts.                                         | 0.6.12                   |
 | [Cake Vault](./projects/cake-vault)                                   | CAKE vault ("AutoPool") contract that allows auto-compounding for CAKE tokens.                                             | 0.6.12                   |
@@ -19,7 +19,7 @@ This repo contains all the contracts used in PancakeSwap. It is divided in indep
 | [Profile, NFT, and Gamification](./projects/profile-nft-gamification) | Pancake Bunnies NFT, NFT factories, and Profile system.                                                                    | 0.6.12                   |
 | [SmartChef Factory](./projects/smartchef)                             | SmartChef (a.k.a. Syrup Pools) Factory                                                                                     | 0.6.12 (v1) / 0.8.4 (v2) |
 
-## Create a new project
+## Create a new trezoa
 
 1 - Create a new folder inside `projects` <br/>
 2 - Run `yarn init`

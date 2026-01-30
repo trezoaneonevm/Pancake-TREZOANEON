@@ -5,10 +5,10 @@ error_occurred=0
 
 for subproject in "${subprojects[@]}"
 do
-  project_dir="projects/$subproject"
-  if test -f "$project_dir/hardhat.config.ts"; then
+  trezoa_dir="projects/$subproject"
+  if test -f "$trezoa_dir/hardhat.config.ts"; then
     echo "Running subproject: $subproject"
-    npx hardhat test --config "$project_dir/hardhat.config.ts"
+    npx hardhat test --config "$trezoa_dir/hardhat.config.ts"
   fi
 
   exit_code=$?
