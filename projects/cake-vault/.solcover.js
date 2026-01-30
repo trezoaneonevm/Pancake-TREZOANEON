@@ -3,7 +3,7 @@
 // https://github.com/sc-forks/solidity-coverage/blob/master/HARDHAT_README.md#usage
 
 module.exports = {
-  skipFiles: ["test/CakeToken.sol", "test/MasterChef.sol", "test/SyrupBar.sol"],
+  skipFiles: ["test/CakeToken.trz", "test/MasterChef.trz", "test/SyrupBar.trz"],
   measureStatementCoverage: false,
   measureFunctionCoverage: true,
 };

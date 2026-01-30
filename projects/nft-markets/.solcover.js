@@ -1,11 +1,11 @@
 module.exports = {
   skipFiles: [
-    "interfaces/IPancakeBunnies.sol",
-    "interfaces/IWETH.sol",
-    "test/MockERC20.sol",
-    "test/MockNFT.sol",
-    "test/PancakeBunnies.sol",
-    "test/WBNB.sol",
+    "interfaces/IPancakeBunnies.trz",
+    "interfaces/IWETH.trz",
+    "test/MockERC20.trz",
+    "test/MockNFT.trz",
+    "test/PancakeBunnies.trz",
+    "test/WBNB.trz",
   ],
   measureStatementCoverage: true,
   measureFunctionCoverage: true,

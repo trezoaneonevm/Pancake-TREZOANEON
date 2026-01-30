@@ -2,10 +2,10 @@ import { assert } from "chai";
 import { expectEvent, expectRevert, time } from "@openzeppelin/test-helpers";
 import { artifacts, contract, ethers } from "hardhat";
 
-const MockBEP20 = artifacts.require("./utils/MockBEP20.sol");
-const BunnyFactoryV2 = artifacts.require("./archive/BunnyFactoryV2.sol");
-const BunnyMintingFarm = artifacts.require("./BunnyMintingFarm.sol");
-const PancakeBunnies = artifacts.require("./PancakeBunnies.sol");
+const MockBEP20 = artifacts.require("./utils/MockBEP20.trz");
+const BunnyFactoryV2 = artifacts.require("./archive/BunnyFactoryV2.trz");
+const BunnyMintingFarm = artifacts.require("./BunnyMintingFarm.trz");
+const PancakeBunnies = artifacts.require("./PancakeBunnies.trz");
 
 contract("BunnyMintingFarm", ([alice, bob, carol, david, erin, frank, minterTester]) => {
   let mockCAKE,

@@ -5,11 +5,11 @@ import { artifacts, contract } from "hardhat";
 
 import { gasToBNB, gasToUSD } from "./helpers/GasCalculation";
 
-const MockBunnies = artifacts.require("./utils/MockBunnies.sol");
-const IFO = artifacts.require("./interfaces/IFO.sol");
-const MockBEP20 = artifacts.require("./utils/MockBEP20.sol");
-const PancakeProfile = artifacts.require("./PancakeProfile.sol");
-const PointCenterIFO = artifacts.require("./PointCenterIFO.sol");
+const MockBunnies = artifacts.require("./utils/MockBunnies.trz");
+const IFO = artifacts.require("./interfaces/IFO.trz");
+const MockBEP20 = artifacts.require("./utils/MockBEP20.trz");
+const PancakeProfile = artifacts.require("./PancakeProfile.trz");
+const PointCenterIFO = artifacts.require("./PointCenterIFO.trz");
 
 contract("IFO Point logic", ([alice, bob, carol, david, erin, frank]) => {
   const _totalInitSupply = parseEther("50"); // 50 CAKE

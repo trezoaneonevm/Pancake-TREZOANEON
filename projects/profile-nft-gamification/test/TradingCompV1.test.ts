@@ -4,13 +4,13 @@ import { advanceBlockTo } from "@openzeppelin/test-helpers/src/time";
 import { artifacts, contract } from "hardhat";
 import { parseEther } from "ethers/lib/utils";
 
-const BunnyFactoryV2 = artifacts.require("./old/BunnyFactoryV2.sol");
-const BunnyFactoryV3 = artifacts.require("./BunnyFactoryV3.sol");
-const BunnyMintingStation = artifacts.require("./BunnyMintingStation.sol");
-const MockBEP20 = artifacts.require("./utils/MockBEP20.sol");
-const PancakeBunnies = artifacts.require("./PancakeBunnies.sol");
-const PancakeProfile = artifacts.require("./PancakeProfile.sol");
-const TradingCompV1 = artifacts.require("./TradingCompV1.sol");
+const BunnyFactoryV2 = artifacts.require("./old/BunnyFactoryV2.trz");
+const BunnyFactoryV3 = artifacts.require("./BunnyFactoryV3.trz");
+const BunnyMintingStation = artifacts.require("./BunnyMintingStation.trz");
+const MockBEP20 = artifacts.require("./utils/MockBEP20.trz");
+const PancakeBunnies = artifacts.require("./PancakeBunnies.trz");
+const PancakeProfile = artifacts.require("./PancakeProfile.trz");
+const TradingCompV1 = artifacts.require("./TradingCompV1.trz");
 
 contract("TradingCompV1", ([alice, bob, carol, david, erin, frank, george, harry]) => {
   const _totalInitSupply = parseEther("50"); // 50 CAKE

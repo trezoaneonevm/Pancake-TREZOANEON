@@ -3,13 +3,13 @@ import { artifacts, contract } from "hardhat";
 import { assert } from "chai";
 import { BN, constants, expectEvent, expectRevert } from "@openzeppelin/test-helpers";
 
-const ERC721NFTMarketV1 = artifacts.require("./ERC721NFTMarketV1.sol");
-const PancakeBunniesWhitelistChecker = artifacts.require("./PancakeBunniesWhitelistChecker.sol");
+const ERC721NFTMarketV1 = artifacts.require("./ERC721NFTMarketV1.trz");
+const PancakeBunniesWhitelistChecker = artifacts.require("./PancakeBunniesWhitelistChecker.trz");
 
-const MockERC20 = artifacts.require("./test/MockERC20.sol");
-const MockNFT = artifacts.require("./test/MockNFT.sol");
-const WBNB = artifacts.require("./test/WBNB.sol");
-const PancakeBunnies = artifacts.require(".test/PancakeBunnies.sol");
+const MockERC20 = artifacts.require("./test/MockERC20.trz");
+const MockNFT = artifacts.require("./test/MockNFT.trz");
+const WBNB = artifacts.require("./test/WBNB.trz");
+const PancakeBunnies = artifacts.require(".test/PancakeBunnies.trz");
 
 contract(
   "ERC721 NFT Market V1",

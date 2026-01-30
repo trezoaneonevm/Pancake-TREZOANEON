@@ -3,12 +3,12 @@ import { artifacts, contract } from "hardhat";
 import { assert, expect } from "chai";
 import { BN, constants, expectEvent, expectRevert, time } from "@openzeppelin/test-helpers";
 
-const MockERC20 = artifacts.require("./utils/MockERC20.sol");
-const PancakeFactory = artifacts.require("./PancakeFactory.sol");
-const PancakePair = artifacts.require("./PancakePair.sol");
-const PancakeRouter = artifacts.require("./PancakeRouter.sol");
-const PancakeZapV1 = artifacts.require("./PancakeZapV1.sol");
-const WBNB = artifacts.require("./WBNB.sol");
+const MockERC20 = artifacts.require("./utils/MockERC20.trz");
+const PancakeFactory = artifacts.require("./PancakeFactory.trz");
+const PancakePair = artifacts.require("./PancakePair.trz");
+const PancakeRouter = artifacts.require("./PancakeRouter.trz");
+const PancakeZapV1 = artifacts.require("./PancakeZapV1.trz");
+const WBNB = artifacts.require("./WBNB.trz");
 
 contract("PancakeZapV1", ([alice, bob, carol, david, erin]) => {
   let maxZapReverseRatio;

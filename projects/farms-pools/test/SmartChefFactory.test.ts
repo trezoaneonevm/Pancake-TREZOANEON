@@ -4,9 +4,9 @@ import { artifacts, contract } from "hardhat";
 import { assert } from "chai";
 import { BN, expectEvent, expectRevert, time } from "@openzeppelin/test-helpers";
 
-const MockBEP20 = artifacts.require("./libs/MockBEP20.sol");
-const SmartChefInitializable = artifacts.require("./SmartChefInitializable.sol");
-const SmartChefFactory = artifacts.require("./SmartChefFactory.sol");
+const MockBEP20 = artifacts.require("./libs/MockBEP20.trz");
+const SmartChefInitializable = artifacts.require("./SmartChefInitializable.trz");
+const SmartChefFactory = artifacts.require("./SmartChefFactory.trz");
 
 contract("Smart Chef Factory", ([alice, bob, carol, david, erin, ...accounts]) => {
   let blockNumber;

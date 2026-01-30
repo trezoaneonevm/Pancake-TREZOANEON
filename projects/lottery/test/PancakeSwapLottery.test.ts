@@ -3,9 +3,9 @@ import { artifacts, contract, ethers } from "hardhat";
 import { BN, expectEvent, time } from "@openzeppelin/test-helpers";
 import { promises as fs } from "fs";
 
-const MockERC20 = artifacts.require("./utils/MockERC20.sol");
-const MockRandomNumberGenerator = artifacts.require("./utils/MockRandomNumberGenerator.sol");
-const PancakeSwapLottery = artifacts.require("./PancakeSwapLottery.sol");
+const MockERC20 = artifacts.require("./utils/MockERC20.trz");
+const MockRandomNumberGenerator = artifacts.require("./utils/MockRandomNumberGenerator.trz");
+const PancakeSwapLottery = artifacts.require("./PancakeSwapLottery.trz");
 
 const PRICE_BNB = 400;
 

@@ -3,7 +3,7 @@ import { constants, expectEvent, expectRevert } from "@openzeppelin/test-helpers
 
 import { artifacts, contract, ethers } from "hardhat";
 
-const PancakeBunnies = artifacts.require("./PancakeBunnies.sol");
+const PancakeBunnies = artifacts.require("./PancakeBunnies.trz");
 
 contract("PancakeBunnies", ([alice, bob, carol]) => {
   let pancakeBunnies;

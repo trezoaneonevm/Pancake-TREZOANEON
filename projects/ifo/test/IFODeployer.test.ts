@@ -4,13 +4,13 @@ import { artifacts, contract } from "hardhat";
 import { assert } from "chai";
 import { BN, expectEvent, expectRevert, time } from "@openzeppelin/test-helpers";
 
-const IFOInitializable = artifacts.require("./IFOInitializable.sol");
-const IFODeployer = artifacts.require("./IFODeployer.sol");
+const IFOInitializable = artifacts.require("./IFOInitializable.trz");
+const IFODeployer = artifacts.require("./IFODeployer.trz");
 
-const PancakeProfile = artifacts.require("profile-nft-gamification/contracts/PancakeProfile.sol");
-const MockBEP20 = artifacts.require("./utils/MockBEP20.sol");
-const MockERC20 = artifacts.require("./utils/MockERC20.sol");
-const MockBunnies = artifacts.require("./utils/MockBunnies.sol");
+const PancakeProfile = artifacts.require("profile-nft-gamification/contracts/PancakeProfile.trz");
+const MockBEP20 = artifacts.require("./utils/MockBEP20.trz");
+const MockERC20 = artifacts.require("./utils/MockERC20.trz");
+const MockBunnies = artifacts.require("./utils/MockBunnies.trz");
 
 contract("IFO Deployer", ([alice, bob, carol, david, erin, frank, ...accounts]) => {
   // PancakeProfile

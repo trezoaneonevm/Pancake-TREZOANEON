@@ -4,7 +4,7 @@ import { BN, constants, expectEvent, expectRevert, time, ether, balance } from "
 
 const PancakePredictionV3 = artifacts.require("PancakePredictionV3");
 const Oracle = artifacts.require("MockAggregatorV3");
-const MockERC20 = artifacts.require("./utils/MockERC20.sol");
+const MockERC20 = artifacts.require("./utils/MockERC20.trz");
 
 const GAS_PRICE = 8000000000; // hardhat default
 // BLOCK_COUNT_MULTPLIER: Only for test, because testing trx causes block to increment which exceeds blockBuffer time checks

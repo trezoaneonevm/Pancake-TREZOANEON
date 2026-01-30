@@ -1,9 +1,9 @@
 module.exports = {
   skipFiles: [
-    "interfaces/IPancakeProfile.sol",
-    "test/MockERC20.sol",
-    "test/MockERC721.sol",
-    "test/MockPancakeProfile.sol",
+    "interfaces/IPancakeProfile.trz",
+    "test/MockERC20.trz",
+    "test/MockERC721.trz",
+    "test/MockPancakeProfile.trz",
   ],
   measureStatementCoverage: true,
   measureFunctionCoverage: true,

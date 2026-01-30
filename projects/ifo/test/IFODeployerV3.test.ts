@@ -4,18 +4,18 @@ import { artifacts, contract } from "hardhat";
 import { assert } from "chai";
 import { BN, expectEvent, expectRevert, time, ether } from "@openzeppelin/test-helpers";
 
-const IFOInitializableV3 = artifacts.require("./IFOInitializableV3.sol");
-const IFODeployerV3 = artifacts.require("./IFODeployerV3.sol");
+const IFOInitializableV3 = artifacts.require("./IFOInitializableV3.trz");
+const IFODeployerV3 = artifacts.require("./IFODeployerV3.trz");
 
-const PancakeProfile = artifacts.require("profile-nft-gamification/contracts/PancakeProfile.sol");
-const MockBEP20 = artifacts.require("./utils/MockBEP20.sol");
-const MockERC20 = artifacts.require("./utils/MockERC20.sol");
-const MockBunnies = artifacts.require("./utils/MockBunnies.sol");
+const PancakeProfile = artifacts.require("profile-nft-gamification/contracts/PancakeProfile.trz");
+const MockBEP20 = artifacts.require("./utils/MockBEP20.trz");
+const MockERC20 = artifacts.require("./utils/MockERC20.trz");
+const MockBunnies = artifacts.require("./utils/MockBunnies.trz");
 
-const CakeToken = artifacts.require("cake-vault/contracts/test/CakeToken.sol");
-const SyrupBar = artifacts.require("cake-vault/contracts/test/SyrupBar.sol");
-const MasterChef = artifacts.require("cake-vault/contracts/test/MasterChef.sol");
-const IFOPool = artifacts.require("cake-vault/contracts/IFOPool.sol");
+const CakeToken = artifacts.require("cake-vault/contracts/test/CakeToken.trz");
+const SyrupBar = artifacts.require("cake-vault/contracts/test/SyrupBar.trz");
+const MasterChef = artifacts.require("cake-vault/contracts/test/MasterChef.trz");
+const IFOPool = artifacts.require("cake-vault/contracts/IFOPool.trz");
 
 const REWARDS_START_BLOCK = 100;
 

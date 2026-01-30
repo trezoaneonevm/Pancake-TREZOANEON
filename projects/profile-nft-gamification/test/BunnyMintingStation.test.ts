@@ -3,33 +3,33 @@ import { BN, expectEvent, expectRevert, time } from "@openzeppelin/test-helpers"
 import { artifacts, contract } from "hardhat";
 import { parseEther } from "ethers/lib/utils";
 
-const MockBEP20 = artifacts.require("./utils/MockBEP20.sol");
-const MockBunnies = artifacts.require("./utils/MockBunnies.sol");
-const AnniversaryAchievement = artifacts.require("./AnniversaryAchievement.sol");
-const BunnyFactoryV2 = artifacts.require("./old/BunnyFactoryV2.sol");
-const BunnyFactoryV3 = artifacts.require("./BunnyFactoryV3.sol");
-const BunnySpecialV1 = artifacts.require("./BunnySpecialV1.sol");
-const BunnySpecialV2 = artifacts.require("./BunnySpecialV2.sol");
-const BunnyCakeVault = artifacts.require("./BunnySpecialCakeVault.sol");
-const BunnyPrediction = artifacts.require("./BunnySpecialPrediction.sol");
-const BunnyMintingStation = artifacts.require("./BunnyMintingStation.sol");
-const PancakeBunnies = artifacts.require("./PancakeBunnies.sol");
-const PancakeProfile = artifacts.require("./PancakeProfile.sol");
-const BunnySpecialLottery = artifacts.require("./BunnySpecialLottery.sol");
-const BunnySpecialAdmin = artifacts.require("./BunnySpecialAdmin.sol");
+const MockBEP20 = artifacts.require("./utils/MockBEP20.trz");
+const MockBunnies = artifacts.require("./utils/MockBunnies.trz");
+const AnniversaryAchievement = artifacts.require("./AnniversaryAchievement.trz");
+const BunnyFactoryV2 = artifacts.require("./old/BunnyFactoryV2.trz");
+const BunnyFactoryV3 = artifacts.require("./BunnyFactoryV3.trz");
+const BunnySpecialV1 = artifacts.require("./BunnySpecialV1.trz");
+const BunnySpecialV2 = artifacts.require("./BunnySpecialV2.trz");
+const BunnyCakeVault = artifacts.require("./BunnySpecialCakeVault.trz");
+const BunnyPrediction = artifacts.require("./BunnySpecialPrediction.trz");
+const BunnyMintingStation = artifacts.require("./BunnyMintingStation.trz");
+const PancakeBunnies = artifacts.require("./PancakeBunnies.trz");
+const PancakeProfile = artifacts.require("./PancakeProfile.trz");
+const BunnySpecialLottery = artifacts.require("./BunnySpecialLottery.trz");
+const BunnySpecialAdmin = artifacts.require("./BunnySpecialAdmin.trz");
 
 // CAKE VAULT
-const CakeVault = artifacts.require("pancake-cake-vault/contracts/CakeVault.sol");
-const CakeToken = artifacts.require("./test/CakeToken.sol");
-const SyrupBar = artifacts.require("./test/SyrupBar.sol");
-const MasterChef = artifacts.require("./test/MasterChef.sol");
+const CakeVault = artifacts.require("pancake-cake-vault/contracts/CakeVault.trz");
+const CakeToken = artifacts.require("./test/CakeToken.trz");
+const SyrupBar = artifacts.require("./test/SyrupBar.trz");
+const MasterChef = artifacts.require("./test/MasterChef.trz");
 
 // PREDICTION
-const BnbPricePrediction = artifacts.require("predictions/contracts/BnbPricePrediction.sol");
-const MockAggregatorV3 = artifacts.require("test/MockAggregatorV3.sol");
+const BnbPricePrediction = artifacts.require("predictions/contracts/BnbPricePrediction.trz");
+const MockAggregatorV3 = artifacts.require("test/MockAggregatorV3.trz");
 
 // LOTTERY
-const MockPancakeSwapLottery = artifacts.require("test/MockPancakeSwapLottery.sol");
+const MockPancakeSwapLottery = artifacts.require("test/MockPancakeSwapLottery.trz");
 
 contract("BunnyFactoryV3 and above", ([alice, bob, carol, david, eve, frank]) => {
   let anniversaryAchievement;

@@ -3,7 +3,7 @@
 // https://github.com/sc-forks/solidity-coverage/blob/master/HARDHAT_README.md#usage
 
 module.exports = {
-  skipFiles: ["test/MockERC20.sol"],
+  skipFiles: ["test/MockERC20.trz"],
   measureStatementCoverage: false,
   measureFunctionCoverage: true,
 };

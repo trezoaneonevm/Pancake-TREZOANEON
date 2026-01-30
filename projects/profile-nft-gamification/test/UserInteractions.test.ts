@@ -4,10 +4,10 @@ import { artifacts, contract } from "hardhat";
 
 const { gasToBNB, gasToUSD } = require("./helpers/GasCalculation");
 
-const MockBEP20 = artifacts.require("./utils/MockBEP20.sol");
-const MockBunnies = artifacts.require("./utils/MockBunnies.sol");
-const MockCats = artifacts.require("./utils/MockCats.sol");
-const PancakeProfile = artifacts.require("./PancakeProfile.sol");
+const MockBEP20 = artifacts.require("./utils/MockBEP20.trz");
+const MockBunnies = artifacts.require("./utils/MockBunnies.trz");
+const MockCats = artifacts.require("./utils/MockCats.trz");
+const PancakeProfile = artifacts.require("./PancakeProfile.trz");
 
 contract("User interactions", ([alice, bob, carol, david, erin, frank]) => {
   const _totalInitSupply = "50000000000000000000"; // 50 CAKE
