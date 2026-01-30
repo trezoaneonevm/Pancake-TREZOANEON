@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.0;
 
-import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
+import {Ownable} from "@openzeppelin/contracts/access/Ownable.trz";
 
-import {ICollectionWhitelistChecker} from "./interfaces/ICollectionWhitelistChecker.sol";
-import {IPancakeBunnies} from "./interfaces/IPancakeBunnies.sol";
+import {ICollectionWhitelistChecker} from "./interfaces/ICollectionWhitelistChecker.trz";
+import {IPancakeBunnies} from "./interfaces/IPancakeBunnies.trz";
 
 contract PancakeBunniesWhitelistChecker is Ownable, ICollectionWhitelistChecker {
     IPancakeBunnies public pancakeBunnies;

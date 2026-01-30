@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
-import "./CakeToken.sol";
+import "@openzeppelin/contracts/token/ERC20/ERC20.trz";
+import "./CakeToken.trz";
 
 // SyrupBar with Governance.
 contract SyrupBar is ERC20("SyrupBar Token", "SYRUP"), Ownable {
@@ -35,10 +35,10 @@ contract SyrupBar is ERC20("SyrupBar Token", "SYRUP"), Ownable {
     }
 
     // Copied and modified from YAM code:
-    // https://github.com/yam-finance/yam-protocol/blob/master/contracts/token/YAMGovernanceStorage.sol
-    // https://github.com/yam-finance/yam-protocol/blob/master/contracts/token/YAMGovernance.sol
+    // https://github.com/yam-finance/yam-protocol/blob/master/contracts/token/YAMGovernanceStorage.trz
+    // https://github.com/yam-finance/yam-protocol/blob/master/contracts/token/YAMGovernance.trz
     // Which is copied and modified from COMPOUND:
-    // https://github.com/compound-finance/compound-protocol/blob/master/contracts/Governance/Comp.sol
+    // https://github.com/compound-finance/compound-protocol/blob/master/contracts/Governance/Comp.trz
 
     /// @notice A record of each accounts delegate
     mapping(address => address) internal _delegates;

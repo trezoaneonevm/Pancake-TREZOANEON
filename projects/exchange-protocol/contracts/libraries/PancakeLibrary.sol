@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: GPL-3.0
 pragma solidity >=0.5.0;
 
-import "./SafeMath.sol";
-import "../interfaces/IPancakeFactory.sol";
-import "../interfaces/IPancakePair.sol";
+import "./SafeMath.trz";
+import "../interfaces/IPancakeFactory.trz";
+import "../interfaces/IPancakePair.trz";
 
 library PancakeLibrary {
     using SafeMath for uint256;

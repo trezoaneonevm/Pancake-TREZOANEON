@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: GPL-3.0
 pragma solidity =0.6.6;
 
-import '@uniswap/lib/contracts/libraries/TransferHelper.sol';
+import '@uniswap/lib/contracts/libraries/TransferHelper.trz';
 
-import "./interfaces/IPancakeRouter02.sol";
-import "./interfaces/IPancakeFactory.sol";
-import "./libraries/PancakeLibrary.sol";
-import "./libraries/SafeMath.sol";
-import "./interfaces/IERC20.sol";
-import "./interfaces/IWETH.sol";
+import "./interfaces/IPancakeRouter02.trz";
+import "./interfaces/IPancakeFactory.trz";
+import "./libraries/PancakeLibrary.trz";
+import "./libraries/SafeMath.trz";
+import "./interfaces/IERC20.trz";
+import "./interfaces/IWETH.trz";
 
 contract PancakeRouter is IPancakeRouter02 {
     using SafeMath for uint256;

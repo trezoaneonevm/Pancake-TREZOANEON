@@ -2,12 +2,12 @@
 pragma solidity ^0.8.4;
 pragma abicoder v2;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/security/ReentrancyGuard.sol";
-import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
-import "./interfaces/IRandomNumberGenerator.sol";
-import "./interfaces/IPancakeSwapLottery.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/security/ReentrancyGuard.trz";
+import "@openzeppelin/contracts/token/ERC20/IERC20.trz";
+import "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.trz";
+import "./interfaces/IRandomNumberGenerator.trz";
+import "./interfaces/IPancakeSwapLottery.trz";
 
 /** @title PancakeSwap Lottery.
  * @notice It is a contract for a lottery system using

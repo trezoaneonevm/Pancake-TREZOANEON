@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.0;
 
-import "@openzeppelin/contracts/access/AccessControl.sol";
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/utils/Counters.sol";
-import "@openzeppelin/contracts/token/ERC721/IERC721.sol";
-import "@openzeppelin/contracts/token/ERC721/ERC721Holder.sol";
+import "@openzeppelin/contracts/access/AccessControl.trz";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/utils/Counters.trz";
+import "@openzeppelin/contracts/token/ERC721/IERC721.trz";
+import "@openzeppelin/contracts/token/ERC721/ERC721Holder.trz";
 
-import "bsc-library/contracts/IBEP20.sol";
-import "bsc-library/contracts/SafeBEP20.sol";
+import "bsc-library/contracts/IBEP20.trz";
+import "bsc-library/contracts/SafeBEP20.trz";
 
 /** @title PancakeProfile.
  * @notice It is a contract for users to bind their address

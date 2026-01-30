@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.0;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "bsc-library/contracts/IBEP20.sol";
-import "bsc-library/contracts/SafeBEP20.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "bsc-library/contracts/IBEP20.trz";
+import "bsc-library/contracts/SafeBEP20.trz";
 
-import "../PancakeBunnies.sol";
+import "../PancakeBunnies.trz";
 
 contract BunnyMintingFarm is Ownable {
     using SafeMath for uint8;

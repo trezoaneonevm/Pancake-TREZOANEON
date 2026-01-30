@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: GPL-3.0
 pragma solidity =0.5.16;
 
-import './interfaces/IPancakePair.sol';
-import './PancakeERC20.sol';
-import './libraries/Math.sol';
-import './libraries/UQ112x112.sol';
-import './interfaces/IERC20.sol';
-import './interfaces/IPancakeFactory.sol';
-import './interfaces/IPancakeCallee.sol';
+import './interfaces/IPancakePair.trz';
+import './PancakeERC20.trz';
+import './libraries/Math.trz';
+import './libraries/UQ112x112.trz';
+import './interfaces/IERC20.trz';
+import './interfaces/IPancakeFactory.trz';
+import './interfaces/IPancakeCallee.trz';
 
 contract PancakePair is IPancakePair, PancakeERC20 {
     using SafeMath  for uint;

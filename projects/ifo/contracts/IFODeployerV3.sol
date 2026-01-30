@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.12;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/token/ERC20/IERC20.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
 
-import "./IFOInitializableV3.sol";
+import "./IFOInitializableV3.trz";
 
 /**
  * @title IFODeployerV3

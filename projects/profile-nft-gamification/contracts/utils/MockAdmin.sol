@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.0;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "../PancakeProfile.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "../PancakeProfile.trz";
 
 /** @title MockAdmin.
  * @notice It is a mock contract to test point roles

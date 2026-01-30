@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.12;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
-import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/utils/ReentrancyGuard.trz";
+import "@openzeppelin/contracts/token/ERC20/IERC20.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
 
-import "profile-nft-gamification/contracts/PancakeProfile.sol";
+import "profile-nft-gamification/contracts/PancakeProfile.trz";
 
-import "./interfaces/IIFOV2.sol";
+import "./interfaces/IIFOV2.trz";
 
 /**
  * @title IFOV2

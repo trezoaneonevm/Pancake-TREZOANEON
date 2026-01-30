@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.12;
 
-import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
-import {PancakeProfile} from "./PancakeProfile.sol";
+import {Ownable} from "@openzeppelin/contracts/access/Ownable.trz";
+import {PancakeProfile} from "./PancakeProfile.trz";
 
 /**
  * @title AnniversaryAchievement.

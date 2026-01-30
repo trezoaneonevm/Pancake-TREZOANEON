@@ -2,7 +2,7 @@
 pragma solidity ^0.6.12;
 
 /** @title IIFOV2.
- * @notice It is an interface for IFOV2.sol
+ * @notice It is an interface for IFOV2.trz
  */
 interface IIFOV2 {
     /**

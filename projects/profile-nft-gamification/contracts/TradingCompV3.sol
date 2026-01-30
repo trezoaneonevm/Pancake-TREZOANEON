@@ -2,14 +2,14 @@
 pragma solidity ^0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/token/ERC721/IERC721Enumerable.sol";
-import "@openzeppelin/contracts/token/ERC721/ERC721Holder.sol";
-import "bsc-library/contracts/IBEP20.sol";
-import "bsc-library/contracts/SafeBEP20.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/token/ERC721/IERC721Enumerable.trz";
+import "@openzeppelin/contracts/token/ERC721/ERC721Holder.trz";
+import "bsc-library/contracts/IBEP20.trz";
+import "bsc-library/contracts/SafeBEP20.trz";
 
-import "./interfaces/IPancakeProfile.sol";
-import "./BunnyMintingStation.sol";
+import "./interfaces/IPancakeProfile.trz";
+import "./BunnyMintingStation.trz";
 
 /** @title TradingCompV3.
 @notice It is a contract for users to collect points

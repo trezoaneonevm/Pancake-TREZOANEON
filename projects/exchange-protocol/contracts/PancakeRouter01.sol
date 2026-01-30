@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: GPL-3.0
 pragma solidity =0.6.6;
 
-import '@uniswap/lib/contracts/libraries/TransferHelper.sol';
+import '@uniswap/lib/contracts/libraries/TransferHelper.trz';
 
-import './libraries/PancakeLibrary.sol';
-import './interfaces/IPancakeRouter01.sol';
-import './interfaces/IPancakeFactory.sol';
-import './interfaces/IERC20.sol';
-import './interfaces/IWETH.sol';
+import './libraries/PancakeLibrary.trz';
+import './interfaces/IPancakeRouter01.trz';
+import './interfaces/IPancakeFactory.trz';
+import './interfaces/IERC20.trz';
+import './interfaces/IWETH.trz';
 
 contract PancakeRouter01 is IPancakeRouter01 {
     address public immutable override factory;

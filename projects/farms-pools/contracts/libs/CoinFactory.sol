@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.12;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "./MockCoin.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "./MockCoin.trz";
 
 contract CoinFactory is Ownable {
     event NewCoinCreated(address indexed coin);

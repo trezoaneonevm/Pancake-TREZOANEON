@@ -2,13 +2,13 @@
 pragma solidity ^0.8.0;
 pragma abicoder v2;
 
-import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
-import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
-import {ERC721} from "@openzeppelin/contracts/token/ERC721/ERC721.sol";
-import {IERC721} from "@openzeppelin/contracts/token/ERC721/IERC721.sol";
-import {ERC721Enumerable} from "@openzeppelin/contracts/token/ERC721/extensions/ERC721Enumerable.sol";
-import {Strings} from "@openzeppelin/contracts/utils/Strings.sol";
+import {Ownable} from "@openzeppelin/contracts/access/Ownable.trz";
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.trz";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.trz";
+import {ERC721} from "@openzeppelin/contracts/token/ERC721/ERC721.trz";
+import {IERC721} from "@openzeppelin/contracts/token/ERC721/IERC721.trz";
+import {ERC721Enumerable} from "@openzeppelin/contracts/token/ERC721/extensions/ERC721Enumerable.trz";
+import {Strings} from "@openzeppelin/contracts/utils/Strings.trz";
 
 /**
  * @title Pancake Squad

@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/utils/Pausable.sol";
-import "./interfaces/AggregatorV3Interface.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/utils/Pausable.trz";
+import "./interfaces/AggregatorV3Interface.trz";
 
 contract BnbPricePrediction is Ownable, Pausable {
     using SafeMath for uint256;

@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.12;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/math/SafeMath.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/math/SafeMath.trz";
 
-import "pancake-cake-vault/contracts/CakeVault.sol";
+import "pancake-cake-vault/contracts/CakeVault.trz";
 
-import "./BunnyMintingStation.sol";
-import "./PancakeProfile.sol";
+import "./BunnyMintingStation.trz";
+import "./PancakeProfile.trz";
 
 /**
  * @title BunnySpecialCakeVault.

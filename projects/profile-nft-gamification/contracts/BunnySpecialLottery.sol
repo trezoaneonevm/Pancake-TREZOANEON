@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.12;
 
-import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
+import {Ownable} from "@openzeppelin/contracts/access/Ownable.trz";
 
-import {IPancakeSwapLottery} from "lottery/contracts/interfaces/IPancakeSwapLottery.sol";
-import {BunnyMintingStation} from "./BunnyMintingStation.sol";
-import {PancakeProfile} from "./PancakeProfile.sol";
+import {IPancakeSwapLottery} from "lottery/contracts/interfaces/IPancakeSwapLottery.trz";
+import {BunnyMintingStation} from "./BunnyMintingStation.trz";
+import {PancakeProfile} from "./PancakeProfile.trz";
 
 contract BunnySpecialLottery is Ownable {
     /*** Contracts ***/

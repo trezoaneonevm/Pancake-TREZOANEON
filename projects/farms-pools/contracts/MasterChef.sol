@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "bsc-library/contracts/IBEP20.sol";
-import "bsc-library/contracts/SafeBEP20.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "bsc-library/contracts/IBEP20.trz";
+import "bsc-library/contracts/SafeBEP20.trz";
 
-import "./CakeToken.sol";
-import "./SyrupBar.sol";
+import "./CakeToken.trz";
+import "./SyrupBar.trz";
 
-// import "@nomiclabs/buidler/console.sol";
+// import "@nomiclabs/buidler/console.trz";
 
 interface IMigratorChef {
     // Perform LP token migration from legacy PancakeSwap to CakeSwap.

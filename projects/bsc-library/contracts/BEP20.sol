@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
 pragma solidity >=0.4.0;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/GSN/Context.sol";
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/utils/Address.sol";
-import "./IBEP20.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/GSN/Context.trz";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/utils/Address.trz";
+import "./IBEP20.trz";
 
 /**
  * @dev Implementation of the {IBEP20} interface.

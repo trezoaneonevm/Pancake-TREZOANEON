@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.4;
 
-import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
-import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
-import {ReentrancyGuard} from "@openzeppelin/contracts/security/ReentrancyGuard.sol";
+import {Ownable} from "@openzeppelin/contracts/access/Ownable.trz";
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.trz";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.trz";
+import {ReentrancyGuard} from "@openzeppelin/contracts/security/ReentrancyGuard.trz";
 
-import {IPancakePair} from "./interfaces/IPancakePair.sol";
-import {IPancakeRouter02} from "./interfaces/IPancakeRouter02.sol";
-import {IWETH} from "./interfaces/IWETH.sol";
-import {Babylonian} from "./libraries/Babylonian.sol";
+import {IPancakePair} from "./interfaces/IPancakePair.trz";
+import {IPancakeRouter02} from "./interfaces/IPancakeRouter02.trz";
+import {IWETH} from "./interfaces/IWETH.trz";
+import {Babylonian} from "./libraries/Babylonian.trz";
 
 /*
  * @author Inspiration from the work of Zapper and Beefy.

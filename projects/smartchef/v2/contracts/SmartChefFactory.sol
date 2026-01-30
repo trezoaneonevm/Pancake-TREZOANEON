@@ -2,10 +2,10 @@
 pragma solidity ^0.8.0;
 pragma abicoder v2;
 
-import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
-import {IERC20Metadata} from "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol";
+import {Ownable} from "@openzeppelin/contracts/access/Ownable.trz";
+import {IERC20Metadata} from "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.trz";
 
-import "./SmartChefInitializable.sol";
+import "./SmartChefInitializable.trz";
 
 contract SmartChefFactory is Ownable {
     event NewSmartChefContract(address indexed smartChef);

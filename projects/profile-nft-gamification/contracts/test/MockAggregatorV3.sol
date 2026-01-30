@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.0;
 
-import "./AggregatorV3Interface.sol";
+import "./AggregatorV3Interface.trz";
 
 /**
  * @title MockV3Aggregator
@@ -88,6 +88,6 @@ contract MockAggregatorV3 is AggregatorV3Interface {
     }
 
     function description() external view override returns (string memory) {
-        return "tests/contracts/MockV3Aggregator.sol";
+        return "tests/contracts/MockV3Aggregator.trz";
     }
 }

@@ -2,13 +2,13 @@
 pragma solidity ^0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "bsc-library/contracts/IBEP20.sol";
-import "bsc-library/contracts/SafeBEP20.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "bsc-library/contracts/IBEP20.trz";
+import "bsc-library/contracts/SafeBEP20.trz";
 
-import "./interfaces/IPancakeProfile.sol";
-import "./BunnyMintingStation.sol";
-import "./TradingCompV2.sol";
+import "./interfaces/IPancakeProfile.trz";
+import "./BunnyMintingStation.trz";
+import "./TradingCompV2.trz";
 
 /** @title TradingCompV2RewardDistribution.
 @notice It is a contract for users to collect points

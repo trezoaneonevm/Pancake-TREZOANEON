@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.0;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
-import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "lottery/contracts/interfaces/IPancakeSwapLottery.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/utils/ReentrancyGuard.trz";
+import "@openzeppelin/contracts/token/ERC20/IERC20.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "lottery/contracts/interfaces/IPancakeSwapLottery.trz";
 
 /** @title PancakeSwap Lottery.
  * @notice It is a contract for a lottery system using

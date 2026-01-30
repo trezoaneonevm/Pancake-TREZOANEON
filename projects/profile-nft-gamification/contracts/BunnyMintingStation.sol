@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.0;
 
-import "@openzeppelin/contracts/access/AccessControl.sol";
-import "./PancakeBunnies.sol";
+import "@openzeppelin/contracts/access/AccessControl.trz";
+import "./PancakeBunnies.trz";
 
 /** @title BunnyMintingStation.
  * @dev This contract allows different factories to mint

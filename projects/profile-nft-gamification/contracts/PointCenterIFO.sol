@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.12;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "./utils/IFO.sol";
-import "./interfaces/IPancakeProfile.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "./utils/IFO.trz";
+import "./interfaces/IPancakeProfile.trz";
 
 /** @title PointCenterIFO.
  * @notice It is a contract for users to collect points
